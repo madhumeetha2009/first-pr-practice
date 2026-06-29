@@ -9,4 +9,7 @@ pushing a branch, and opening a pull request.
 
 ## Getting started
 
-Clone the repo and explore the files.
+```sh
+git clone https://github.com/madhumeetha2009/first-pr-practice.git
+cd first-pr-practice
+```
